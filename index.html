@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<!-- This line tells the browser "this is a modern HTML5 document" -->
+<html lang="en">
+<head>
+  <!-- Everything in <head> is invisible on the page but important for browsers/search engines -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ^ This line makes the site mobile-friendly (it tells phones not to zoom out) -->
+
+  <title>Alex Carter | Software Developer Portfolio</title>
+  <!-- ^ PLACEHOLDER: This text shows in the browser tab. Change "Alex Carter" to your name. -->
+
+  <meta name="description" content="Alex Carter is a software developer specializing in web development. Explore my projects, skills, and resume." />
+  <!-- ^ PLACEHOLDER: This is what shows up on Google search results. Edit to describe you. -->
+
+  <!-- Favicon: the small icon in the browser tab -->
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+
+  <!-- This links our CSS file (the design rules) to this HTML file -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts: importing professional fonts for free -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icon library (for social media icons, menu icons, etc.) - free, no install needed -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="header" id="header">
+    <nav class="navbar">
+      <a href="#hero" class="logo">Prajwal Vispute</a>
+      <!-- ^ PLACEHOLDER: Change "Alex Carter" to your name -->
+
+      <!-- Hamburger menu icon for mobile (only shows on small screens) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <!-- Dark mode toggle button -->
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ HERO SECTION (the big intro at the top) ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-content fade-in">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Prajwal Vispute</h1>
+      <!-- ^ PLACEHOLDER: your name -->
+
+      <h2 class="hero-tagline">Software Developer crafting clean, modern web experiences</h2>
+      <!-- ^ PLACEHOLDER: your tagline -->
+
+      <p class="hero-subtext">
+        I build fast, responsive, and user-friendly websites and applications.
+        Welcome to my portfolio — take a look at my work below.
+      </p>
+      <!-- ^ PLACEHOLDER: short intro -->
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+
+      <!-- Social links -->
+      <div class="hero-socials">
+        <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <!-- ^ PLACEHOLDER: replace "yourusername" with your real social links -->
+      </div>
+    </div>
+
+    <div class="hero-image fade-in">
+      <img src="images/profile.jpg" alt="Photo of Prajwal Vispute" />
+      <!-- ^ This loads your photo. Make sure your photo file is named profile.jpg inside the images folder -->
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="section" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-subtitle">A little about who I am and what I do</p>
+
+    <div class="about-content">
+      <p>
+        I'm a software developer with a passion for building clean, functional, and user-friendly
+        digital experiences. I enjoy solving problems with code and constantly learning new tools
+        and technologies. When I'm not coding, I like exploring new ideas, collaborating with
+        others, and improving my craft one project at a time.
+      </p>
+      <!-- ^ PLACEHOLDER: replace with your real bio (2-4 sentences is plenty) -->
+    </div>
+  </section>
+
+  <!-- ============ SKILLS SECTION ============ -->
+  <section class="section section-alt" id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <p class="section-subtitle">Technologies and tools I work with</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fa-brands fa-html5"></i>
+        <h3>HTML5</h3>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-css3-alt"></i>
+        <h3>CSS3</h3>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-js"></i>
+        <h3>JavaScript</h3>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-react"></i>
+        <h3>React</h3>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-git-alt"></i>
+        <h3>Git & GitHub</h3>
+      </div>
+      <div class="skill-card">
+        <i class="fa-solid fa-database"></i>
+        <h3>SQL / Databases</h3>
+      </div>
+      <!-- ^ PLACEHOLDER: add, remove, or rename skill-cards to match your real skills -->
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS SECTION ============ -->
+  <section class="section" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <p class="section-subtitle">A few things I've built recently</p>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="images/project1.jpg" alt="Screenshot of Project One" />
+        <div class="project-info">
+          <h3>Project Name One</h3>
+          <p>A short description of what this project does and what problem it solves.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <a href="#" target="_blank">Source Code <i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/project2.jpg" alt="Screenshot of Project Two" />
+        <div class="project-info">
+          <h3>Project Name Two</h3>
+          <p>A short description of what this project does and what problem it solves.</p>
+          <div class="project-tags">
+            <span>React</span><span>API</span><span>CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <a href="#" target="_blank">Source Code <i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- ^ PLACEHOLDER: duplicate this project-card block to add more projects -->
+    </div>
+  </section>
+
+  <!-- ============ RESUME SECTION ============ -->
+  <section class="section section-alt" id="resume">
+    <h2 class="section-title">Resume</h2>
+    <p class="section-subtitle">Download a copy of my resume</p>
+    <div class="resume-box">
+      <a href="resume/resume.pdf" download class="btn btn-primary">
+        <i class="fa-solid fa-download"></i> Download Resume (PDF)
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-subtitle">Have a question or want to work together?</p>
+
+    <div class="contact-box">
+      <p>The easiest way to reach me is by email — just click the button below:</p>
+      <a href="mailto:prajwalk.vispute@gmail.com?subject=Portfolio Contact" class="btn btn-primary">
+        <i class="fa-solid fa-envelope"></i> Email Me
+      </a>
+      <!-- ^ PLACEHOLDER: replace youremail@example.com with your real email -->
+
+      <div class="hero-socials contact-socials">
+        <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Prajwal Vispute. All rights reserved.</p>
+    <!-- ^ PLACEHOLDER: your name. The year updates automatically via JavaScript. -->
+  </footer>
+
+  <!-- This links our JavaScript file. Always place script tags near the end of body -->
+  <script src="script.js"></script>
+</body>
+</html>
